@@ -25,4 +25,4 @@ The full license text is included in the `LICENSE` file.
 
 ## Deprecation
 
-Due to sonatype cap limits, this is being deprecated.  These are availble in github releases now and I do need to ask team to turn on immutibility.
+Due to sonatype cap limits, this is being deprecated.  These are available in github releases now and I do need to ask team to turn on immutability.
